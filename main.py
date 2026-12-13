@@ -4,7 +4,8 @@
 The excuse works by status reversal, not by a list of mishaps: a stopped
 elevator is ordinary, but being detained by an impromptu election is not.
 The specific 7:48 time makes it sound like a report, and the final clause
-turns the delay into an unwanted promotion.
+turns the delay into an unwanted promotion. No second punchline:
+the speech request already closes the joke.
 """
 
 import os
